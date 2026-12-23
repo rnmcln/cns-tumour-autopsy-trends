@@ -1,0 +1,50 @@
+{
+  "title": "Autopsy after death from malignant brain tumour in the United States, 2003 to 2024: analysis code",
+  "upload_type": "software",
+  "description": "Analysis code, complete CDC WONDER request documents, re-run scripts and expected-total checks for a national study of autopsy after death from malignant brain tumour (ICD-10 C71 as underlying cause) in the United States, 2003 to 2024, using the CDC WONDER Multiple Cause of Death files (datasets D77 and D157). The data are public NCHS statistics and are not redistributed.",
+  "creators": [
+    {
+      "name": "Lawson McLean, Aaron",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany",
+      "orcid": "0000-0001-5528-6905"
+    },
+    {
+      "name": "Kahr, Julian",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"
+    },
+    {
+      "name": "Barthel, Chiara",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany"
+    },
+    {
+      "name": "Faust, Henriette",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany"
+    },
+    {
+      "name": "von Saß, Christiane",
+      "affiliation": "Department of Palliative Care, Brandenburg Medical School Theodor Fontane and Faculty of Health Sciences Brandenburg, Rüdersdorf bei Berlin, Germany; Department of Palliative and Neuropalliative Care, Immanuel Clinic Rüdersdorf, University Hospital of the Brandenburg Medical School Theodor Fontane, Rüdersdorf bei Berlin, Germany"
+    },
+    {
+      "name": "Neumeister, Anne",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"
+    },
+    {
+      "name": "Senft, Christian",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany; Comprehensive Cancer Centre Central Germany (CCCG), Jena Campus, Jena, Germany"
+    },
+    {
+      "name": "Kamp, Marcel A.",
+      "affiliation": "Department of Palliative Care, Brandenburg Medical School Theodor Fontane and Faculty of Health Sciences Brandenburg, Rüdersdorf bei Berlin, Germany; Department of Palliative and Neuropalliative Care, Immanuel Clinic Rüdersdorf, University Hospital of the Brandenburg Medical School Theodor Fontane, Rüdersdorf bei Berlin, Germany"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "autopsy",
+    "brain neoplasms",
+    "brain stem neoplasms",
+    "death certificates",
+    "place of death",
+    "CDC WONDER",
+    "vital statistics"
+  ]
+}

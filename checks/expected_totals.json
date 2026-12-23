@@ -1,0 +1,163 @@
+{
+ "c71_1999_2002_unknown": 49824,
+ "c71_2003_2020": 265714,
+ "c71_2021_2024": 70710,
+ "c71_autopsies_2003_2024": 3926,
+ "displayed_cells": {
+  "resp_aut_year.xml": {
+   "ncols": 2,
+   "cells": 58
+  },
+  "resp_aut_year157.xml": {
+   "ncols": 2,
+   "cells": 12
+  },
+  "resp_aut_pod.xml": {
+   "ncols": 2,
+   "cells": 24
+  },
+  "resp_aut_pod_yr.xml": {
+   "ncols": 3,
+   "cells": 304
+  },
+  "resp_aut_pod_yr157.xml": {
+   "ncols": 3,
+   "cells": 59
+  },
+  "resp_aut_age_yr.xml": {
+   "ncols": 3,
+   "cells": 488
+  },
+  "resp_aut_age_yr157.xml": {
+   "ncols": 3,
+   "cells": 99
+  },
+  "resp_aut_sexrace.xml": {
+   "ncols": 3,
+   "cells": 23
+  },
+  "resp_aut_sexrace157.xml": {
+   "ncols": 3,
+   "cells": 24
+  },
+  "resp_aut_site.xml": {
+   "ncols": 2,
+   "cells": 405
+  },
+  "resp_aut_site0320.xml": {
+   "ncols": 2,
+   "cells": 403
+  },
+  "resp_aut_site157.xml": {
+   "ncols": 2,
+   "cells": 386
+  }
+ },
+ "pooled_tables": {
+  "resp_aut_age_pooled_2003_2008.xml": {
+   "ncols": 2,
+   "cells": 33,
+   "suppressed_cells": 0,
+   "period": "2003-2008",
+   "labels_sha256": "6e0c11cded0f307b1d86a2f5fce8c5feb1296cd916846993799d6becaf012366"
+  },
+  "resp_aut_age_pooled_2009_2014.xml": {
+   "ncols": 2,
+   "cells": 32,
+   "suppressed_cells": 0,
+   "period": "2009-2014",
+   "labels_sha256": "60d9c6bf1f3c911e9e861d1d743d461cadce3a6337fc207fdd81832037d315af"
+  },
+  "resp_aut_age_pooled_2015_2020.xml": {
+   "ncols": 2,
+   "cells": 32,
+   "suppressed_cells": 0,
+   "period": "2015-2020",
+   "labels_sha256": "60d9c6bf1f3c911e9e861d1d743d461cadce3a6337fc207fdd81832037d315af"
+  },
+  "resp_aut_age_pooled_2021_2024.xml": {
+   "ncols": 2,
+   "cells": 30,
+   "suppressed_cells": 0,
+   "period": "2021-2024",
+   "labels_sha256": "b3f1285bb6167e460d244c31d205c99383d6eff39f519a72d08456a5a071655b"
+  },
+  "resp_aut_c717_age_pooled_2003_2008.xml": {
+   "ncols": 2,
+   "cells": 36,
+   "suppressed_cells": 10,
+   "period": "2003-2008",
+   "labels_sha256": "7a49409f9048994b467b7934b89ec04c7197bbf05363dcacd57d258573e62ea2"
+  },
+  "resp_aut_c717_age_pooled_2009_2014.xml": {
+   "ncols": 2,
+   "cells": 36,
+   "suppressed_cells": 17,
+   "period": "2009-2014",
+   "labels_sha256": "47255b60c81308f52eb1e777af0ebc618fbe10a2ab27d4c10cea42562b929938"
+  },
+  "resp_aut_c717_age_pooled_2015_2020.xml": {
+   "ncols": 2,
+   "cells": 36,
+   "suppressed_cells": 16,
+   "period": "2015-2020",
+   "labels_sha256": "b6516b22de309f590004a812e5c60567ba3bc132acd58db9b2e7960b250556c2"
+  },
+  "resp_aut_c717_age_pooled_2021_2024.xml": {
+   "ncols": 2,
+   "cells": 36,
+   "suppressed_cells": 16,
+   "period": "2021-2024",
+   "labels_sha256": "7e53c3c91b68f3ce84af3b92c3ab77af3862015154773826e3b944735b4593e6"
+  },
+  "resp_aut_pod_pooled_2003_2008.xml": {
+   "ncols": 2,
+   "cells": 22,
+   "suppressed_cells": 0,
+   "period": "2003-2008",
+   "labels_sha256": "8e0993b541258b1af455cbbae17de4501034e99b10745cd6a57a688f04fccf4d"
+  },
+  "resp_aut_pod_pooled_2009_2014.xml": {
+   "ncols": 2,
+   "cells": 21,
+   "suppressed_cells": 0,
+   "period": "2009-2014",
+   "labels_sha256": "4d7f95292abf704f22e06d0950d4b2eafaa802d132de1c9489f28cd74220e117"
+  },
+  "resp_aut_pod_pooled_2015_2020.xml": {
+   "ncols": 2,
+   "cells": 20,
+   "suppressed_cells": 0,
+   "period": "2015-2020",
+   "labels_sha256": "b2b5add223eff9d13385f7b963e7b434cb3a2f3a7af808b9d091d48537569d32"
+  },
+  "resp_aut_pod_pooled_2021_2024.xml": {
+   "ncols": 2,
+   "cells": 19,
+   "suppressed_cells": 0,
+   "period": "2021-2024",
+   "labels_sha256": "a68dde1d8ef5b93d197df462347dd3bfe02ea38b419730e676b22be2234f3bb3"
+  },
+  "resp_aut_race_pod_2003_2020.xml": {
+   "ncols": 3,
+   "cells": 65,
+   "suppressed_cells": 0,
+   "period": "2003-2020",
+   "labels_sha256": "a7a0c4eacb141786abf477511b3b3bb873228fb56b5b3efcc52a3bff2af6c9ef"
+  },
+  "resp_aut_race_pod_2021_2024.xml": {
+   "ncols": 3,
+   "cells": 189,
+   "suppressed_cells": 41,
+   "period": "2021-2024",
+   "labels_sha256": "3551ced838e03baca7f3be5e264ce27743f688aa7d0f3c3770cc7dbb5e8e8248"
+  },
+  "resp_aut_site_2003_2008.xml": {
+   "ncols": 2,
+   "cells": 394,
+   "suppressed_cells": 0,
+   "period": "2003-2008",
+   "labels_sha256": "f7b9db6ccdad01347ffe92e9ed171edd4b4e9b42db66fd34d65399a0494eb36b"
+  }
+ }
+}
